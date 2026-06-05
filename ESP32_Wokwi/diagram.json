@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "author": "Monitoreo Banco de Baterias",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "board-esp32-devkit-v1", "id": "esp", "top": -2.72, "left": -100.8, "attrs": {} },
+    {
+      "type": "wokwi-potentiometer",
+      "id": "pot1",
+      "top": -212.5,
+      "left": 105.4,
+      "attrs": { "value": "50" }
+    },
+    {
+      "type": "wokwi-ds18b20",
+      "id": "temp1",
+      "top": -180,
+      "left": 250,
+      "attrs": { "temperature": "54.6" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "pullup",
+      "top": 14.4,
+      "left": 239.45,
+      "rotate": 180,
+      "attrs": { "value": "4700" }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "ledGreen",
+      "top": -128.4,
+      "left": -178.6,
+      "attrs": { "color": "green", "flip": "" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "rGreen",
+      "top": 13,
+      "left": -183.25,
+      "rotate": 270,
+      "attrs": { "value": "220" }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "ledRed",
+      "top": -128.4,
+      "left": -245.8,
+      "attrs": { "color": "red", "flip": "" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "rRed",
+      "top": -35,
+      "left": -250.45,
+      "rotate": 270,
+      "attrs": { "value": "220" }
+    },
+    { "type": "wokwi-buzzer", "id": "buzz1", "top": -170.4, "left": -343.8, "attrs": {} },
+    { "type": "wokwi-gnd", "id": "gnd1", "top": 9.6, "left": -346.2, "attrs": {} },
+    { "type": "wokwi-gnd", "id": "gnd2", "top": 9.6, "left": -269.4, "attrs": {} },
+    { "type": "wokwi-gnd", "id": "gnd3", "top": 9.6, "left": -192.6, "attrs": {} },
+    { "type": "wokwi-gnd", "id": "gnd4", "top": -105.6, "left": 66.6, "attrs": {} },
+    { "type": "wokwi-gnd", "id": "gnd5", "top": -86.4, "left": 210.6, "attrs": {} }
+  ],
+  "connections": [
+    [ "pot1:VCC", "esp:3V3", "red", [ "h-0.8", "v96" ] ],
+    [ "pot1:SIG", "esp:34", "green", [] ],
+    [ "temp1:VDD", "esp:3V3", "red", [] ],
+    [ "temp1:DQ", "esp:4", "yellow", [] ],
+    [ "esp:25", "rGreen:1", "green", [] ],
+    [ "rGreen:2", "ledGreen:A", "cyan", [] ],
+    [ "esp:26", "rRed:1", "red", [] ],
+    [ "rRed:2", "ledRed:A", "yellow", [ "v-94.8" ] ],
+    [ "buzz1:1", "esp:27", "purple", [] ],
+    [ "esp:D25", "rGreen:1", "cyan", [ "h-134.4", "h-67.2" ] ],
+    [ "esp:D26", "rRed:1", "gold", [ "h-19.2", "h-96" ] ],
+    [ "esp:D27", "buzz1:2", "magenta", [ "h-67.2", "h-124.4" ] ],
+    [ "buzz1:1", "gnd1:GND", "black", [ "h-19.2", "v96" ] ],
+    [ "ledRed:C", "gnd2:GND", "black", [ "h-28.4", "v96" ] ],
+    [ "ledGreen:C", "gnd3:GND", "black", [ "h-18.8", "v96" ] ],
+    [ "pot1:SIG", "esp:D34", "blue", [ "v86.4", "h-259.6", "v105.6" ] ],
+    [ "pot1:GND", "gnd4:GND", "black", [ "v0" ] ],
+    [ "temp1:GND", "gnd5:GND", "black", [ "v0" ] ],
+    [ "temp1:DQ", "pullup:2", "purple", [ "v130.87", "h-25.47" ] ],
+    [ "temp1:VCC", "pullup:1", "red", [ "h22.88", "v150.62" ] ],
+    [ "pullup:2", "esp:D4", "purple", [ "v0" ] ],
+    [ "pullup:1", "esp:3V3", "red", [ "v0" ] ]
+  ],
+  "dependencies": {}
+}

@@ -1,0 +1,1913 @@
+[
+    {
+        "id": "db32f914bc6feb48",
+        "type": "tab",
+        "label": "Flujo 1",
+        "disabled": true,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "5a1470c27a32cbf3",
+        "type": "tab",
+        "label": "Flujo 2",
+        "disabled": true,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "698d30b5b254f201",
+        "type": "tab",
+        "label": "Dashboard Banco Baterías 48V",
+        "disabled": false,
+        "info": ""
+    },
+    {
+        "id": "f1.mqtt.broker",
+        "type": "mqtt-broker",
+        "name": "Mosquitto Public",
+        "broker": "test.mosquitto.org",
+        "port": "1883",
+        "clientid": "",
+        "usetls": false,
+        "compatmode": false,
+        "keepalive": "60",
+        "cleansession": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthPayload": "",
+        "closeTopic": "",
+        "closeQos": "0",
+        "closePayload": "",
+        "willTopic": "",
+        "willQos": "0",
+        "willPayload": ""
+    },
+    {
+        "id": "tab1",
+        "type": "ui_tab",
+        "name": "Panel ESP32",
+        "icon": "dashboard",
+        "order": 1
+    },
+    {
+        "id": "group1",
+        "type": "ui_group",
+        "name": "Monitoreo de Seguridad",
+        "tab": "tab1",
+        "order": 1,
+        "disp": true,
+        "width": "6",
+        "collapse": false
+    },
+    {
+        "id": "5c9352f47143d66d",
+        "type": "ui_base",
+        "theme": {
+            "name": "theme-light",
+            "lightTheme": {
+                "default": "#0094CE",
+                "baseColor": "#0094CE",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif",
+                "edited": true,
+                "reset": false
+            },
+            "darkTheme": {
+                "default": "#097479",
+                "baseColor": "#097479",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif",
+                "edited": false
+            },
+            "customTheme": {
+                "name": "Untitled Theme 1",
+                "default": "#4B7930",
+                "baseColor": "#4B7930",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif"
+            },
+            "themeState": {
+                "base-color": {
+                    "default": "#0094CE",
+                    "value": "#0094CE",
+                    "edited": false
+                },
+                "page-titlebar-backgroundColor": {
+                    "value": "#0094CE",
+                    "edited": false
+                },
+                "page-backgroundColor": {
+                    "value": "#fafafa",
+                    "edited": false
+                },
+                "page-sidebar-backgroundColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "group-textColor": {
+                    "value": "#1bbfff",
+                    "edited": false
+                },
+                "group-borderColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "group-backgroundColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "widget-textColor": {
+                    "value": "#111111",
+                    "edited": false
+                },
+                "widget-backgroundColor": {
+                    "value": "#0094ce",
+                    "edited": false
+                },
+                "widget-borderColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "base-font": {
+                    "value": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif"
+                }
+            },
+            "angularTheme": {
+                "primary": "indigo",
+                "accents": "blue",
+                "warn": "red",
+                "background": "grey",
+                "palette": "light"
+            }
+        },
+        "site": {
+            "name": "Node-RED Dashboard",
+            "hideToolbar": "false",
+            "allowSwipe": "false",
+            "lockMenu": "false",
+            "allowTempTheme": "true",
+            "dateFormat": "DD/MM/YYYY",
+            "sizes": {
+                "sx": 48,
+                "sy": 48,
+                "gx": 6,
+                "gy": 6,
+                "cx": 6,
+                "cy": 6,
+                "px": 0,
+                "py": 0
+            }
+        }
+    },
+    {
+        "id": "7b77d7331b3ebc0a",
+        "type": "ui_tab",
+        "name": "Panel Industrial Pro",
+        "icon": "dashboard",
+        "order": 1
+    },
+    {
+        "id": "0a643430afd23866",
+        "type": "ui_group",
+        "name": "Monitor de Distancia",
+        "tab": "7b77d7331b3ebc0a",
+        "order": 1,
+        "disp": true,
+        "width": "6"
+    },
+    {
+        "id": "d72516accd16eb14",
+        "type": "ui_group",
+        "name": "Histórico de Proximidad",
+        "tab": "7b77d7331b3ebc0a",
+        "order": 2,
+        "disp": true,
+        "width": "6"
+    },
+    {
+        "id": "404a45a05a2225ae",
+        "type": "ui_group",
+        "name": "Estado del Sistema",
+        "tab": "7b77d7331b3ebc0a",
+        "order": 3,
+        "disp": true,
+        "width": "6"
+    },
+    {
+        "id": "60d2636be087eefa",
+        "type": "ui_group",
+        "name": "Estado de Actuadores",
+        "tab": "7b77d7331b3ebc0a",
+        "order": 4,
+        "disp": true,
+        "width": "6"
+    },
+    {
+        "id": "e5cc324a137a2650",
+        "type": "ui_tab",
+        "name": "Panel Industrial Pro",
+        "icon": "dashboard",
+        "order": 1
+    },
+    {
+        "id": "261f5d6e3c44e457",
+        "type": "ui_group",
+        "name": "Monitor de Distancia",
+        "tab": "e5cc324a137a2650",
+        "order": 1,
+        "disp": true,
+        "width": "6"
+    },
+    {
+        "id": "c68f5113806f0aa1",
+        "type": "ui_group",
+        "name": "Histórico de Proximidad",
+        "tab": "e5cc324a137a2650",
+        "order": 2,
+        "disp": true,
+        "width": "6"
+    },
+    {
+        "id": "92a20f81860ccf86",
+        "type": "ui_group",
+        "name": "Estado del Sistema",
+        "tab": "e5cc324a137a2650",
+        "order": 3,
+        "disp": true,
+        "width": "6"
+    },
+    {
+        "id": "c5fb80d533b5fd70",
+        "type": "ui_group",
+        "name": "Estado de Actuadores",
+        "tab": "e5cc324a137a2650",
+        "order": 4,
+        "disp": true,
+        "width": "6"
+    },
+    {
+        "id": "5912984499864118",
+        "type": "ui_tab",
+        "name": "Panel Industrial Pro",
+        "icon": "dashboard",
+        "order": 1
+    },
+    {
+        "id": "0f996d64ed67fb05",
+        "type": "ui_group",
+        "name": "Monitor de Distancia",
+        "tab": "5912984499864118",
+        "order": 1,
+        "disp": true,
+        "width": "6"
+    },
+    {
+        "id": "037c9116bb8b14f4",
+        "type": "ui_group",
+        "name": "Histórico de Proximidad",
+        "tab": "5912984499864118",
+        "order": 2,
+        "disp": true,
+        "width": "6"
+    },
+    {
+        "id": "0edf2e634f364a3a",
+        "type": "ui_group",
+        "name": "Estado del Sistema",
+        "tab": "5912984499864118",
+        "order": 3,
+        "disp": true,
+        "width": "6"
+    },
+    {
+        "id": "3c8b8650286e3e31",
+        "type": "ui_group",
+        "name": "Estado de Actuadores",
+        "tab": "5912984499864118",
+        "order": 4,
+        "disp": true,
+        "width": "6"
+    },
+    {
+        "id": "3e1f45258288a175",
+        "type": "ui_tab",
+        "name": "Panel de Seguridad",
+        "icon": "dashboard",
+        "order": 1
+    },
+    {
+        "id": "393e9a0f79413011",
+        "type": "ui_group",
+        "name": "Distancia",
+        "tab": "3e1f45258288a175",
+        "order": 1,
+        "disp": true,
+        "width": "6"
+    },
+    {
+        "id": "5ce17aa8a0489af3",
+        "type": "ui_group",
+        "name": "Historial",
+        "tab": "3e1f45258288a175",
+        "order": 2,
+        "disp": true,
+        "width": "6"
+    },
+    {
+        "id": "32944011e16bf7a5",
+        "type": "ui_group",
+        "name": "Estado del Sistema",
+        "tab": "3e1f45258288a175",
+        "order": 3,
+        "disp": true,
+        "width": "6"
+    },
+    {
+        "id": "1b5466ad3f34ce8c",
+        "type": "ui_tab",
+        "name": "Seguridad Industrial",
+        "icon": "dashboard",
+        "order": 1
+    },
+    {
+        "id": "b6b5547a46dee62a",
+        "type": "ui_group",
+        "name": "Distancia",
+        "tab": "1b5466ad3f34ce8c",
+        "order": 1,
+        "disp": true,
+        "width": "6"
+    },
+    {
+        "id": "9e3ef6c679e0ebee",
+        "type": "ui_group",
+        "name": "Historial",
+        "tab": "1b5466ad3f34ce8c",
+        "order": 2,
+        "disp": true,
+        "width": "6"
+    },
+    {
+        "id": "b70ba53f52b4fc7c",
+        "type": "ui_group",
+        "name": "Estado del Sistema",
+        "tab": "1b5466ad3f34ce8c",
+        "order": 3,
+        "disp": true,
+        "width": "6"
+    },
+    {
+        "id": "f93b0a5ce2eb07e4",
+        "type": "ui_tab",
+        "name": "Seguridad Industrial Pro",
+        "icon": "dashboard",
+        "order": 1
+    },
+    {
+        "id": "650df00ebb11fd6d",
+        "type": "ui_group",
+        "name": "Distancia",
+        "tab": "f93b0a5ce2eb07e4",
+        "order": 1,
+        "disp": true,
+        "width": "6"
+    },
+    {
+        "id": "683033955f266c31",
+        "type": "ui_group",
+        "name": "Historial",
+        "tab": "f93b0a5ce2eb07e4",
+        "order": 2,
+        "disp": true,
+        "width": "6"
+    },
+    {
+        "id": "e00fdb081293dc2b",
+        "type": "ui_group",
+        "name": "Estado del Sistema",
+        "tab": "f93b0a5ce2eb07e4",
+        "order": 3,
+        "disp": true,
+        "width": "6"
+    },
+    {
+        "id": "f712e8ae3645b486",
+        "type": "mqtt-broker",
+        "name": "Mosquitto Publico",
+        "broker": "test.mosquitto.org",
+        "port": "1883",
+        "clientid": "",
+        "usetls": false
+    },
+    {
+        "id": "d57484474026d3c3",
+        "type": "ui_tab",
+        "name": "ESP32 Seguridad",
+        "icon": "dashboard"
+    },
+    {
+        "id": "broker_temp",
+        "type": "mqtt-broker",
+        "name": "Mosquitto Publico",
+        "broker": "test.mosquitto.org",
+        "port": "1883",
+        "clientid": "",
+        "usetls": false
+    },
+    {
+        "id": "tab_dashboard_temp",
+        "type": "ui_tab",
+        "name": "Temperatura ESP32",
+        "icon": "dashboard"
+    },
+    {
+        "id": "grupo_temp",
+        "type": "ui_group",
+        "name": "Monitoreo",
+        "tab": "tab_dashboard_temp",
+        "order": 1,
+        "width": "6"
+    },
+    {
+        "id": "f6bb17ca41cacc53",
+        "type": "ui_tab",
+        "name": "Monitoreo de Seguridad",
+        "icon": "dashboard",
+        "order": 1
+    },
+    {
+        "id": "85fa8ae59d7c8799",
+        "type": "ui_group",
+        "name": "Distancia",
+        "tab": "f6bb17ca41cacc53",
+        "order": 1,
+        "disp": true,
+        "width": "6"
+    },
+    {
+        "id": "aa496b2d76e6a08e",
+        "type": "ui_group",
+        "name": "Histórico de Proximidad",
+        "tab": "f6bb17ca41cacc53",
+        "order": 2,
+        "disp": true,
+        "width": "6"
+    },
+    {
+        "id": "03c4dcc399e895f1",
+        "type": "ui_group",
+        "name": "Estado del Sistema",
+        "tab": "f6bb17ca41cacc53",
+        "order": 3,
+        "disp": true,
+        "width": "6"
+    },
+    {
+        "id": "4f5723281735ae3a",
+        "type": "ui_tab",
+        "name": "Monitoreo de Seguridad",
+        "icon": "security",
+        "order": 1
+    },
+    {
+        "id": "56ba876f3a0038f8",
+        "type": "ui_group",
+        "name": "Panel de Control",
+        "tab": "4f5723281735ae3a",
+        "order": 1,
+        "disp": false,
+        "width": "6"
+    },
+    {
+        "id": "743470d12feb204e",
+        "type": "ui_tab",
+        "name": "Monitoreo de Seguridad",
+        "icon": "security",
+        "order": 1
+    },
+    {
+        "id": "1892992c6fdae09d",
+        "type": "ui_group",
+        "name": "Panel de Control",
+        "tab": "743470d12feb204e",
+        "order": 1,
+        "disp": false,
+        "width": "6"
+    },
+    {
+        "id": "c4124970a86c8150",
+        "type": "ui_tab",
+        "name": "Monitoreo de Seguridad",
+        "icon": "security",
+        "order": 1
+    },
+    {
+        "id": "29c5ce7b635305df",
+        "type": "ui_group",
+        "name": "Panel de Control Principal",
+        "tab": "c4124970a86c8150",
+        "order": 1,
+        "disp": false,
+        "width": "12"
+    },
+    {
+        "id": "7c4a65e7661ca6a8",
+        "type": "ui_tab",
+        "name": "Monitoreo de Seguridad",
+        "icon": "security",
+        "order": 1
+    },
+    {
+        "id": "0af53b0777f8cd29",
+        "type": "ui_group",
+        "name": "Panel de Control Principal",
+        "tab": "7c4a65e7661ca6a8",
+        "order": 1,
+        "disp": false,
+        "width": "12"
+    },
+    {
+        "id": "f26da246403bd0b1",
+        "type": "ui_group",
+        "name": "Panel Taller1",
+        "tab": "d57484474026d3c3",
+        "order": 1,
+        "width": "6"
+    },
+    {
+        "id": "f1_broker",
+        "type": "mqtt-broker",
+        "name": "Mosquitto Publico",
+        "broker": "test.mosquitto.org",
+        "port": "1883",
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": 4,
+        "keepalive": 15,
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "t1",
+        "type": "ui_tab",
+        "name": "Panel de Seguridad",
+        "icon": "dashboard",
+        "order": 1
+    },
+    {
+        "id": "g1",
+        "type": "ui_group",
+        "name": "Control de Temperatura",
+        "tab": "t1",
+        "order": 1,
+        "disp": true,
+        "width": "6",
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "mqttbroker1",
+        "type": "mqtt-broker",
+        "name": "HiveMQ Public",
+        "broker": "broker.hivemq.com",
+        "port": "1883",
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": "4",
+        "keepalive": "60",
+        "cleansession": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthRetain": "false",
+        "birthPayload": "",
+        "closeTopic": "",
+        "closeQos": "0",
+        "closeRetain": "false",
+        "closePayload": "",
+        "willTopic": "",
+        "willQos": "0",
+        "willRetain": "false",
+        "willPayload": ""
+    },
+    {
+        "id": "d88707b814cc2957",
+        "type": "mqtt-broker",
+        "name": "HiveMQ",
+        "broker": "broker.hivemq.com",
+        "port": "1883",
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": "4"
+    },
+    {
+        "id": "508912ab806b10e4",
+        "type": "ui_tab",
+        "name": "Banco de Baterías",
+        "icon": "dashboard",
+        "order": 1
+    },
+    {
+        "id": "abf7df41e14c27f2",
+        "type": "ui_group",
+        "name": "Variables",
+        "tab": "508912ab806b10e4",
+        "order": 1,
+        "width": "12"
+    },
+    {
+        "id": "broker_hivemq",
+        "type": "mqtt-broker",
+        "name": "HiveMQ Public",
+        "broker": "broker.hivemq.com",
+        "port": "1883",
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": "4",
+        "keepalive": "60",
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthRetain": "false",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closeRetain": "false",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willRetain": "false",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "tab_dashboard",
+        "type": "ui_tab",
+        "name": "Banco de Baterías 48V",
+        "icon": "dashboard",
+        "order": 1,
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "grupo_titulo",
+        "type": "ui_group",
+        "name": "Sistema de Monitoreo IoT",
+        "tab": "tab_dashboard",
+        "order": 1,
+        "disp": false,
+        "width": "12",
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "grupo_estado",
+        "type": "ui_group",
+        "name": "Estado General del Sistema",
+        "tab": "tab_dashboard",
+        "order": 2,
+        "disp": true,
+        "width": "12",
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "grupo_resumen",
+        "type": "ui_group",
+        "name": "Resumen del Sistema",
+        "tab": "tab_dashboard",
+        "order": 3,
+        "disp": true,
+        "width": "12",
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "grupo_mediciones",
+        "type": "ui_group",
+        "name": "Mediciones en Tiempo Real",
+        "tab": "tab_dashboard",
+        "order": 4,
+        "disp": true,
+        "width": "12",
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "grupo_graficas",
+        "type": "ui_group",
+        "name": "Tendencias Históricas",
+        "tab": "tab_dashboard",
+        "order": 5,
+        "disp": true,
+        "width": "12",
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "grupo_alarmas",
+        "type": "ui_group",
+        "name": "Alarmas Activas",
+        "tab": "tab_dashboard",
+        "order": 6,
+        "disp": true,
+        "width": "12",
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "grupo_rangos",
+        "type": "ui_group",
+        "name": "Rangos de Referencia",
+        "tab": "tab_dashboard",
+        "order": 7,
+        "disp": true,
+        "width": "12",
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "broker_hivemq_prof",
+        "type": "mqtt-broker",
+        "name": "HiveMQ Public",
+        "broker": "broker.hivemq.com",
+        "port": "1883",
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": "4",
+        "keepalive": "60",
+        "cleansession": true
+    },
+    {
+        "id": "tab_dashboard_prof",
+        "type": "ui_tab",
+        "name": "Banco de Baterías 48V",
+        "icon": "dashboard",
+        "order": 1
+    },
+    {
+        "id": "grupo_titulo_prof",
+        "type": "ui_group",
+        "name": "Sistema de Monitoreo IoT",
+        "tab": "tab_dashboard_prof",
+        "order": 1,
+        "disp": false,
+        "width": "12"
+    },
+    {
+        "id": "grupo_resumen_prof",
+        "type": "ui_group",
+        "name": "Resumen del Sistema",
+        "tab": "tab_dashboard_prof",
+        "order": 2,
+        "disp": true,
+        "width": "12"
+    },
+    {
+        "id": "grupo_estado_prof",
+        "type": "ui_group",
+        "name": "Estado General del Sistema",
+        "tab": "tab_dashboard_prof",
+        "order": 3,
+        "disp": true,
+        "width": "12"
+    },
+    {
+        "id": "grupo_mediciones_prof",
+        "type": "ui_group",
+        "name": "Mediciones en Tiempo Real",
+        "tab": "tab_dashboard_prof",
+        "order": 4,
+        "disp": true,
+        "width": "12"
+    },
+    {
+        "id": "grupo_graficas_prof",
+        "type": "ui_group",
+        "name": "Tendencias Históricas",
+        "tab": "tab_dashboard_prof",
+        "order": 5,
+        "disp": true,
+        "width": "12"
+    },
+    {
+        "id": "grupo_alarmas_prof",
+        "type": "ui_group",
+        "name": "Alarmas Activas",
+        "tab": "tab_dashboard_prof",
+        "order": 6,
+        "disp": true,
+        "width": "12"
+    },
+    {
+        "id": "grupo_rangos_prof",
+        "type": "ui_group",
+        "name": "Rangos de Referencia",
+        "tab": "tab_dashboard_prof",
+        "order": 7,
+        "disp": true,
+        "width": "12"
+    },
+    {
+        "id": "broker_hivemq_soc",
+        "type": "mqtt-broker",
+        "name": "HiveMQ Public",
+        "broker": "broker.hivemq.com",
+        "port": "1883",
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": "4",
+        "keepalive": "60",
+        "cleansession": true
+    },
+    {
+        "id": "dashboard_tab_soc",
+        "type": "ui_tab",
+        "name": "Banco de Baterías 48V",
+        "icon": "dashboard",
+        "order": 1
+    },
+    {
+        "id": "grupo_titulo_soc",
+        "type": "ui_group",
+        "name": "Monitor Inteligente",
+        "tab": "dashboard_tab_soc",
+        "order": 1,
+        "disp": false,
+        "width": "12"
+    },
+    {
+        "id": "grupo_resumen_soc",
+        "type": "ui_group",
+        "name": "Resumen del Sistema",
+        "tab": "dashboard_tab_soc",
+        "order": 2,
+        "disp": true,
+        "width": "12"
+    },
+    {
+        "id": "grupo_estado_soc",
+        "type": "ui_group",
+        "name": "Estado General del Sistema",
+        "tab": "dashboard_tab_soc",
+        "order": 3,
+        "disp": true,
+        "width": "12"
+    },
+    {
+        "id": "grupo_mediciones_soc",
+        "type": "ui_group",
+        "name": "Mediciones en Tiempo Real",
+        "tab": "dashboard_tab_soc",
+        "order": 4,
+        "disp": true,
+        "width": "12"
+    },
+    {
+        "id": "grupo_graficas_soc",
+        "type": "ui_group",
+        "name": "Tendencias Históricas",
+        "tab": "dashboard_tab_soc",
+        "order": 5,
+        "disp": true,
+        "width": "12"
+    },
+    {
+        "id": "grupo_alarmas_soc",
+        "type": "ui_group",
+        "name": "Alarmas Activas",
+        "tab": "dashboard_tab_soc",
+        "order": 6,
+        "disp": true,
+        "width": "12"
+    },
+    {
+        "id": "grupo_rangos_soc",
+        "type": "ui_group",
+        "name": "Rangos de Referencia",
+        "tab": "dashboard_tab_soc",
+        "order": 7,
+        "disp": true,
+        "width": "12"
+    },
+    {
+        "id": "sqlite_config_baterias",
+        "type": "sqlitedb",
+        "db": "C:\\sqlite\\baterias.db",
+        "mode": "RWC"
+    },
+    {
+        "id": "cefce0b04bfb979b",
+        "type": "ui_group",
+        "name": "Historial SQLite",
+        "tab": "tab_dashboard",
+        "order": 8,
+        "disp": true,
+        "width": "12",
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "6a231f8618f25d21",
+        "type": "mqtt in",
+        "z": "db32f914bc6feb48",
+        "name": "Entrada Distancia",
+        "topic": "wil/taller1/distancia",
+        "qos": "0",
+        "datatype": "auto",
+        "broker": "f1.mqtt.broker",
+        "inputs": 0,
+        "x": 310,
+        "y": 140,
+        "wires": [
+            [
+                "eb1c26f1dea7d8e9",
+                "625f3d4a5dc9c5bc"
+            ]
+        ]
+    },
+    {
+        "id": "eb1c26f1dea7d8e9",
+        "type": "ui_gauge",
+        "z": "db32f914bc6feb48",
+        "group": "0af53b0777f8cd29",
+        "order": 1,
+        "width": 12,
+        "height": 5,
+        "title": "Distancia Actual (cm)",
+        "label": "cm",
+        "format": "{{value}}",
+        "min": 0,
+        "max": "400",
+        "colors": [
+            "#ca3838",
+            "#e6e600",
+            "#00ad14"
+        ],
+        "seg1": "50",
+        "seg2": "100",
+        "x": 600,
+        "y": 140,
+        "wires": []
+    },
+    {
+        "id": "625f3d4a5dc9c5bc",
+        "type": "ui_chart",
+        "z": "db32f914bc6feb48",
+        "group": "0af53b0777f8cd29",
+        "order": 2,
+        "width": 12,
+        "height": 5,
+        "label": "Histórico de Proximidad",
+        "chartType": "line",
+        "legend": "false",
+        "xformat": "HH:mm:ss",
+        "interpolate": "linear",
+        "nodata": "Esperando datos del sensor...",
+        "ymin": "0",
+        "ymax": "400",
+        "removeOlder": "10",
+        "removeOlderUnit": "60",
+        "outputs": 1,
+        "x": 610,
+        "y": 220,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "e18fafcb857d6488",
+        "type": "mqtt in",
+        "z": "db32f914bc6feb48",
+        "topic": "wil/taller1/estado",
+        "broker": "f1.mqtt.broker",
+        "inputs": 0,
+        "x": 300,
+        "y": 300,
+        "wires": [
+            [
+                "db6f873b256d5fe6"
+            ]
+        ]
+    },
+    {
+        "id": "db6f873b256d5fe6",
+        "type": "ui_text",
+        "z": "db32f914bc6feb48",
+        "group": "0af53b0777f8cd29",
+        "order": 3,
+        "width": 12,
+        "height": 1,
+        "name": "",
+        "label": "Estado del Sistema:",
+        "format": "<b style='font-size:1.5em; color:{{msg.payload==\"RIESGO\"?\"#e74c3c\":\"#2ecc71\"}}; float:right;'>{{msg.payload}}</b>",
+        "layout": "row-left",
+        "className": "",
+        "style": false,
+        "font": "",
+        "fontSize": "",
+        "color": "#000000",
+        "x": 600,
+        "y": 300,
+        "wires": []
+    },
+    {
+        "id": "af5bd98ad94bd777",
+        "type": "mqtt in",
+        "z": "db32f914bc6feb48",
+        "topic": "wil/taller1/ledVerde",
+        "broker": "f1.mqtt.broker",
+        "inputs": 0,
+        "x": 310,
+        "y": 400,
+        "wires": [
+            [
+                "1dc290aef10780a9"
+            ]
+        ]
+    },
+    {
+        "id": "1dc290aef10780a9",
+        "type": "ui_template",
+        "z": "db32f914bc6feb48",
+        "group": "0af53b0777f8cd29",
+        "name": "LED Verde Visual",
+        "order": 4,
+        "width": 6,
+        "height": 2,
+        "format": "<div style=\"display: flex; align-items: center; justify-content: center; gap: 20px; padding: 10px;\">\n    <span style=\"font-size: 1.2em; font-weight: bold;\">Led Verde:</span>\n    <div style=\"text-align: center;\">\n        <div style=\"width: 45px; height: 45px; border-radius: 50%; border: 3px solid #333; background-color: {{msg.payload == 'Activo' ? '#2ecc71' : '#145a32'}}; box-shadow: {{msg.payload == 'Activo' ? '0 0 20px #2ecc71' : 'none'}};\"></div>\n        <b style=\"display: block; margin-top: 5px;\">{{msg.payload}}</b>\n    </div>\n</div>",
+        "x": 590,
+        "y": 400,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "bb16ea79ace3cad1",
+        "type": "mqtt in",
+        "z": "db32f914bc6feb48",
+        "topic": "wil/taller1/ledRojo",
+        "broker": "f1.mqtt.broker",
+        "inputs": 0,
+        "x": 300,
+        "y": 500,
+        "wires": [
+            [
+                "e6ff9015d8649290"
+            ]
+        ]
+    },
+    {
+        "id": "e6ff9015d8649290",
+        "type": "ui_template",
+        "z": "db32f914bc6feb48",
+        "group": "0af53b0777f8cd29",
+        "name": "LED Rojo Visual",
+        "order": 5,
+        "width": 6,
+        "height": 2,
+        "format": "<div style=\"display: flex; align-items: center; justify-content: center; gap: 20px; padding: 10px;\">\n    <span style=\"font-size: 1.2em; font-weight: bold;\">Led Rojo:</span>\n    <div style=\"text-align: center;\">\n        <div style=\"width: 45px; height: 45px; border-radius: 50%; border: 3px solid #333; background-color: {{msg.payload == 'Activo' ? '#e74c3c' : '#7b241c'}}; box-shadow: {{msg.payload == 'Activo' ? '0 0 20px #e74c3c' : 'none'}};\"></div>\n        <b style=\"display: block; margin-top: 5px;\">{{msg.payload}}</b>\n    </div>\n</div>",
+        "x": 580,
+        "y": 500,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "n1",
+        "type": "mqtt in",
+        "z": "5a1470c27a32cbf3",
+        "name": "Temperatura",
+        "topic": "WilsonFtemp",
+        "qos": "1",
+        "datatype": "auto-detect",
+        "broker": "f1_broker",
+        "nl": false,
+        "rap": false,
+        "inputs": 0,
+        "x": 430,
+        "y": 200,
+        "wires": [
+            [
+                "n4"
+            ]
+        ]
+    },
+    {
+        "id": "n2",
+        "type": "mqtt in",
+        "z": "5a1470c27a32cbf3",
+        "name": "Humedad",
+        "topic": "WilsonFhum",
+        "qos": "1",
+        "datatype": "auto-detect",
+        "broker": "f1_broker",
+        "nl": false,
+        "rap": false,
+        "inputs": 0,
+        "x": 420,
+        "y": 300,
+        "wires": [
+            [
+                "n5"
+            ]
+        ]
+    },
+    {
+        "id": "n3",
+        "type": "mqtt in",
+        "z": "5a1470c27a32cbf3",
+        "name": "Alerta Emergencia",
+        "topic": "WilsonF/emergencia",
+        "qos": "1",
+        "datatype": "auto-detect",
+        "broker": "f1_broker",
+        "nl": false,
+        "rap": false,
+        "inputs": 0,
+        "x": 450,
+        "y": 420,
+        "wires": [
+            [
+                "n6"
+            ]
+        ]
+    },
+    {
+        "id": "n4",
+        "type": "ui_gauge",
+        "z": "5a1470c27a32cbf3",
+        "name": "TEMPERATURA",
+        "group": "g1",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "gtype": "donut",
+        "title": "Temperatura (°C)",
+        "label": "°C",
+        "format": "{{value}}",
+        "min": 0,
+        "max": "100",
+        "colors": [
+            "#00b500",
+            "#e6e600",
+            "#ca3838"
+        ],
+        "seg1": "20",
+        "seg2": "31",
+        "diff": false,
+        "className": "",
+        "x": 750,
+        "y": 200,
+        "wires": []
+    },
+    {
+        "id": "n5",
+        "type": "ui_chart",
+        "z": "5a1470c27a32cbf3",
+        "name": "WilsonFhum",
+        "group": "g1",
+        "order": 2,
+        "width": "0",
+        "height": "0",
+        "label": "HUMEDAD",
+        "chartType": "line",
+        "legend": "false",
+        "xformat": "HH:mm:ss",
+        "interpolate": "linear",
+        "nodata": "",
+        "dot": true,
+        "ymin": "0",
+        "ymax": "100",
+        "removeOlder": "5",
+        "removeOlderPoints": "",
+        "removeOlderUnit": "60",
+        "cutout": "",
+        "useOneColor": false,
+        "useUTC": false,
+        "colors": [
+            "#1f77b4",
+            "#aec7e8",
+            "#ff7f0e",
+            "#2ca02c",
+            "#98df8a",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "outputs": 1,
+        "useDifferentColor": false,
+        "className": "",
+        "x": 730,
+        "y": 300,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "n6",
+        "type": "ui_toast",
+        "z": "5a1470c27a32cbf3",
+        "position": "top right",
+        "displayTime": "5",
+        "highlight": "",
+        "sendall": true,
+        "outputs": 0,
+        "ok": "OK",
+        "cancel": "",
+        "raw": false,
+        "className": "",
+        "topic": "EMERGENCIA",
+        "name": "Notificación Alerta",
+        "x": 750,
+        "y": 420,
+        "wires": []
+    },
+    {
+        "id": "n7",
+        "type": "ui_switch",
+        "z": "5a1470c27a32cbf3",
+        "name": "Paro",
+        "label": "Estado del Sistema",
+        "tooltip": "",
+        "group": "g1",
+        "order": 3,
+        "width": 0,
+        "height": 0,
+        "passthru": true,
+        "decouple": "false",
+        "topic": "WilsonF/paro",
+        "topicType": "str",
+        "style": "",
+        "onvalue": "ON",
+        "onvalueType": "str",
+        "onicon": "",
+        "oncolor": "",
+        "offvalue": "OFF",
+        "offvalueType": "str",
+        "officon": "",
+        "offcolor": "",
+        "animate": false,
+        "className": "",
+        "x": 410,
+        "y": 100,
+        "wires": [
+            [
+                "n8"
+            ]
+        ]
+    },
+    {
+        "id": "n8",
+        "type": "mqtt out",
+        "z": "5a1470c27a32cbf3",
+        "name": "Paro",
+        "topic": "WilsonF/paro",
+        "qos": "1",
+        "retain": "false",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "f1_broker",
+        "x": 710,
+        "y": 100,
+        "wires": []
+    },
+    {
+        "id": "10d5307dc16b141f",
+        "type": "mqtt in",
+        "z": "698d30b5b254f201",
+        "name": "MQTT Voltaje",
+        "topic": "bateria/voltaje",
+        "qos": "0",
+        "datatype": "auto",
+        "broker": "broker_hivemq",
+        "inputs": 0,
+        "x": 90,
+        "y": 220,
+        "wires": [
+            [
+                "3fef7634ec931628"
+            ]
+        ]
+    },
+    {
+        "id": "fc12f6e9b4ece906",
+        "type": "mqtt in",
+        "z": "698d30b5b254f201",
+        "name": "MQTT Temperatura",
+        "topic": "bateria/temperatura",
+        "qos": "0",
+        "datatype": "auto",
+        "broker": "broker_hivemq",
+        "inputs": 0,
+        "x": 110,
+        "y": 520,
+        "wires": [
+            [
+                "9240e9d39a7097a3"
+            ]
+        ]
+    },
+    {
+        "id": "3fef7634ec931628",
+        "type": "function",
+        "z": "698d30b5b254f201",
+        "name": "Evaluar Voltaje + SOC",
+        "func": "let v = parseFloat(msg.payload);\nmsg.payload = v;\n\nlet estado = {};\nlet alarma = {};\nlet soc = {};\nlet soc_texto = {};\n\nif (v >= 48) {\n    estado.payload = \"🟢 ÓPTIMO - Voltaje normal del banco\";\n    alarma.payload = \"Sin alarma de voltaje\";\n    soc.payload = 100;\n    soc_texto.payload = \"🔋 Óptimo (100%)\";\n}\nelse if (v >= 46) {\n    estado.payload = \"🟢 BUENO - Banco con carga adecuada\";\n    alarma.payload = \"Sin alarma crítica\";\n    soc.payload = 75;\n    soc_texto.payload = \"🔋 Bueno (75%)\";\n}\nelse if (v >= 44) {\n    estado.payload = \"🟡 ALERTA - Carga media\";\n    alarma.payload = \"Alerta: carga media\";\n    soc.payload = 50;\n    soc_texto.payload = \"🔋 Medio (50%)\";\n}\nelse if (v >= 42) {\n    estado.payload = \"🟠 BAJO - Revisar autonomía\";\n    alarma.payload = \"Alerta: voltaje bajo\";\n    soc.payload = 25;\n    soc_texto.payload = \"🔋 Bajo (25%)\";\n}\nelse {\n    estado.payload = \"🔴 CRÍTICO - Riesgo de descarga profunda\";\n    alarma.payload = \"Crítico: riesgo de descarga profunda\";\n    soc.payload = 0;\n    soc_texto.payload = \"🔋 Crítico (0%)\";\n}\n\nreturn [msg, estado, alarma, soc, soc_texto];",
+        "outputs": 5,
+        "x": 340,
+        "y": 220,
+        "wires": [
+            [
+                "8ac60340ff999be4",
+                "3518e3c36219d8e0",
+                "e7f1f50f9eabbca4"
+            ],
+            [
+                "1bb94af3b6efaaf1"
+            ],
+            [
+                "3df17d3ef669f343"
+            ],
+            [
+                "6095b3317a411bb7"
+            ],
+            [
+                "3861fa88a6dfc665"
+            ]
+        ]
+    },
+    {
+        "id": "9240e9d39a7097a3",
+        "type": "function",
+        "z": "698d30b5b254f201",
+        "name": "Evaluar Temperatura",
+        "func": "let t = parseFloat(msg.payload);\nmsg.payload = t;\n\nlet estado = {};\nlet alarma = {};\n\nif (t >= 15 && t <= 28) {\n    estado.payload = \"🟢 NORMAL - Temperatura segura\";\n    alarma.payload = \"Sin alarma de temperatura\";\n} else if (t >= 29 && t <= 39) {\n    estado.payload = \"🟡 PRECAUCIÓN - Temperatura elevada\";\n    alarma.payload = \"Precaución: temperatura elevada\";\n} else if (t >= 40) {\n    estado.payload = \"🔴 CRÍTICO - Riesgo por alta temperatura\";\n    alarma.payload = \"Crítico: temperatura mayor o igual a 40°C\";\n} else {\n    estado.payload = \"🟡 BAJA TEMPERATURA - Revisar ambiente\";\n    alarma.payload = \"Precaución: temperatura baja\";\n}\n\nreturn [msg, estado, alarma];",
+        "outputs": 3,
+        "x": 360,
+        "y": 520,
+        "wires": [
+            [
+                "1b5392a36ac38783",
+                "7a946cb0cd4e2e79",
+                "1efcbd136387a011"
+            ],
+            [
+                "70eaa1e2c67877fe"
+            ],
+            [
+                "4ed5129b116640b0"
+            ]
+        ]
+    },
+    {
+        "id": "697581d3b0a21a61",
+        "type": "ui_template",
+        "z": "698d30b5b254f201",
+        "group": "grupo_titulo",
+        "name": "CONTROL DE BATERIAS",
+        "order": 1,
+        "width": 12,
+        "height": 2,
+        "format": "<div style='background:#0b1320;color:white;padding:15px;border-radius:10px;text-align:center;border:1px solid #00ffff;'>\n\n  <h1 style='margin:0;font-size:26px;'>\n    🔋 SISTEMA IoT DE MONITOREO PREDICTIVO\n    <br>\nBANCO DE BATERÍAS 48V\n  </h1>\n\n  <p style='margin:5px 0 0;color:#00ff88;'>\n    ESP32 | MQTT | Node-RED | SQLite | Mantenimiento Predictivo\n  </p>\n\n</div>",
+        "storeOutMessages": true,
+        "fwdInMessages": true,
+        "resendOnRefresh": false,
+        "templateScope": "local",
+        "className": "",
+        "x": 130,
+        "y": 40,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "1bb94af3b6efaaf1",
+        "type": "ui_text",
+        "z": "698d30b5b254f201",
+        "group": "grupo_estado",
+        "order": 1,
+        "width": 12,
+        "height": 1,
+        "name": "Estado Voltaje",
+        "label": "Estado del Voltaje:",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "className": "",
+        "style": false,
+        "font": "",
+        "fontSize": "",
+        "color": "#000000",
+        "x": 740,
+        "y": 180,
+        "wires": []
+    },
+    {
+        "id": "70eaa1e2c67877fe",
+        "type": "ui_text",
+        "z": "698d30b5b254f201",
+        "group": "grupo_estado",
+        "order": 2,
+        "width": 12,
+        "height": 1,
+        "name": "Estado Temperatura",
+        "label": "Estado de Temperatura:",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "x": 760,
+        "y": 580,
+        "wires": []
+    },
+    {
+        "id": "e7f1f50f9eabbca4",
+        "type": "ui_text",
+        "z": "698d30b5b254f201",
+        "group": "grupo_resumen",
+        "order": 1,
+        "width": 4,
+        "height": 1,
+        "name": "Voltaje Actual",
+        "label": "🔋 Voltaje Actual:",
+        "format": "{{msg.payload}} V",
+        "layout": "row-spread",
+        "x": 740,
+        "y": 20,
+        "wires": []
+    },
+    {
+        "id": "1efcbd136387a011",
+        "type": "ui_text",
+        "z": "698d30b5b254f201",
+        "group": "grupo_resumen",
+        "order": 2,
+        "width": 4,
+        "height": 1,
+        "name": "Temperatura Actual",
+        "label": "🌡️ Temperatura Actual:",
+        "format": "{{msg.payload}} °C",
+        "layout": "row-spread",
+        "x": 750,
+        "y": 520,
+        "wires": []
+    },
+    {
+        "id": "3861fa88a6dfc665",
+        "type": "ui_text",
+        "z": "698d30b5b254f201",
+        "group": "grupo_resumen",
+        "order": 3,
+        "width": 4,
+        "height": 1,
+        "name": "SOC Texto",
+        "label": "Estado de Carga:",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "x": 730,
+        "y": 300,
+        "wires": []
+    },
+    {
+        "id": "8ac60340ff999be4",
+        "type": "ui_gauge",
+        "z": "698d30b5b254f201",
+        "name": "Voltaje del Banco",
+        "group": "grupo_mediciones",
+        "order": 1,
+        "width": 4,
+        "height": 5,
+        "gtype": "gage",
+        "title": "Voltaje del Banco",
+        "label": "V",
+        "format": "{{value}}",
+        "min": 0,
+        "max": 55,
+        "colors": [
+            "#ff0000",
+            "#ffff00",
+            "#00b050"
+        ],
+        "seg1": "42",
+        "seg2": "48",
+        "x": 750,
+        "y": 80,
+        "wires": []
+    },
+    {
+        "id": "1b5392a36ac38783",
+        "type": "ui_gauge",
+        "z": "698d30b5b254f201",
+        "name": "Temperatura del Banco",
+        "group": "grupo_mediciones",
+        "order": 2,
+        "width": 4,
+        "height": 5,
+        "gtype": "gage",
+        "title": "Temperatura del Banco",
+        "label": "°C",
+        "format": "{{value}}",
+        "min": 0,
+        "max": 60,
+        "colors": [
+            "#00b050",
+            "#ffff00",
+            "#ff0000"
+        ],
+        "seg1": "28",
+        "seg2": "40",
+        "x": 770,
+        "y": 400,
+        "wires": []
+    },
+    {
+        "id": "6095b3317a411bb7",
+        "type": "ui_gauge",
+        "z": "698d30b5b254f201",
+        "name": "Estado de Carga SOC",
+        "group": "grupo_mediciones",
+        "order": 3,
+        "width": 4,
+        "height": 5,
+        "gtype": "gage",
+        "title": "Estado de Carga SOC",
+        "label": "%",
+        "format": "{{value}}",
+        "min": 0,
+        "max": 100,
+        "colors": [
+            "#ff0000",
+            "#ffff00",
+            "#00b050"
+        ],
+        "seg1": "25",
+        "seg2": "75",
+        "x": 760,
+        "y": 260,
+        "wires": []
+    },
+    {
+        "id": "3518e3c36219d8e0",
+        "type": "ui_chart",
+        "z": "698d30b5b254f201",
+        "name": "Histórico Voltaje",
+        "group": "grupo_graficas",
+        "order": 1,
+        "width": 12,
+        "height": 5,
+        "label": "Histórico de Voltaje",
+        "chartType": "line",
+        "legend": "false",
+        "xformat": "HH:mm:ss",
+        "interpolate": "linear",
+        "nodata": "Esperando datos...",
+        "dot": false,
+        "ymin": "0",
+        "ymax": "55",
+        "removeOlder": "10",
+        "removeOlderUnit": "60",
+        "colors": [
+            "#00aaff"
+        ],
+        "outputs": 1,
+        "x": 740,
+        "y": 140,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "7a946cb0cd4e2e79",
+        "type": "ui_chart",
+        "z": "698d30b5b254f201",
+        "name": "Histórico Temperatura",
+        "group": "grupo_graficas",
+        "order": 2,
+        "width": 12,
+        "height": 5,
+        "label": "Histórico de Temperatura",
+        "chartType": "line",
+        "legend": "false",
+        "xformat": "HH:mm:ss",
+        "interpolate": "linear",
+        "nodata": "Esperando datos...",
+        "dot": false,
+        "ymin": "0",
+        "ymax": "60",
+        "removeOlder": "10",
+        "removeOlderUnit": "60",
+        "colors": [
+            "#ff7f0e"
+        ],
+        "outputs": 1,
+        "x": 760,
+        "y": 460,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "3df17d3ef669f343",
+        "type": "ui_text",
+        "z": "698d30b5b254f201",
+        "group": "grupo_alarmas",
+        "order": 1,
+        "width": 12,
+        "height": 1,
+        "name": "Alarma Voltaje",
+        "label": "Alarma de Voltaje:",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "x": 740,
+        "y": 220,
+        "wires": []
+    },
+    {
+        "id": "4ed5129b116640b0",
+        "type": "ui_text",
+        "z": "698d30b5b254f201",
+        "group": "grupo_alarmas",
+        "order": 2,
+        "width": 12,
+        "height": 1,
+        "name": "Alarma Temperatura",
+        "label": "Alarma de Temperatura:",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "x": 760,
+        "y": 640,
+        "wires": []
+    },
+    {
+        "id": "59f6be428800122c",
+        "type": "ui_template",
+        "z": "698d30b5b254f201",
+        "group": "grupo_rangos",
+        "name": "Tabla Rangos",
+        "order": 1,
+        "width": 12,
+        "height": 7,
+        "format": "<div style='background:#101820;color:white;padding:15px;border-radius:10px;'>\n<h3 style='color:#00aaff;margin-top:0;'>Rangos de Operación</h3>\n<table style='width:100%;border-collapse:collapse;text-align:center;'>\n<tr style='background:#1c2b3a;color:#00aaff;'>\n<th style='padding:8px;'>Variable</th><th>Óptimo / Normal</th><th>Alerta / Precaución</th><th>Crítico</th>\n</tr>\n<tr>\n<td style='padding:8px;'>Voltaje</td><td style='color:#00ff66;'>≥ 48 V</td><td style='color:#ffff00;'>42 V a 47.99 V</td><td style='color:#ff3333;'>&lt; 42 V</td>\n</tr>\n<tr>\n<td style='padding:8px;'>Temperatura</td><td style='color:#00ff66;'>15 °C a 28 °C</td><td style='color:#ffff00;'>29 °C a 39 °C</td><td style='color:#ff3333;'>≥ 40 °C</td>\n</tr>\n<tr>\n<td style='padding:8px;'>SOC</td><td style='color:#00ff66;'>75% - 100%</td><td style='color:#ffff00;'>25% - 50%</td><td style='color:#ff3333;'>0%</td>\n</tr>\n</table>\n</div>",
+        "x": 100,
+        "y": 400,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "a175f80bfe0c6c10",
+        "type": "mqtt in",
+        "z": "698d30b5b254f201",
+        "name": "MQTT Alarma ESP32",
+        "topic": "bateria/alarma",
+        "qos": "0",
+        "datatype": "auto",
+        "broker": "broker_hivemq",
+        "inputs": 0,
+        "x": 120,
+        "y": 660,
+        "wires": [
+            [
+                "73e918caff9bc372",
+                "70c413776ad8108b"
+            ]
+        ]
+    },
+    {
+        "id": "73e918caff9bc372",
+        "type": "ui_text",
+        "z": "698d30b5b254f201",
+        "group": "grupo_alarmas",
+        "order": 1,
+        "width": 12,
+        "height": 1,
+        "name": "Estado General ESP32",
+        "label": "Estado General ESP32:",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "x": 410,
+        "y": 640,
+        "wires": []
+    },
+    {
+        "id": "70c413776ad8108b",
+        "type": "ui_template",
+        "z": "698d30b5b254f201",
+        "group": "grupo_alarmas",
+        "name": "Banner Alarma ESP32",
+        "order": 2,
+        "width": 12,
+        "height": 2,
+        "format": "<div\n    style=\"padding:15px;border-radius:10px;font-size:22px;font-weight:bold;text-align:center;background-color:{{(msg.payload || '').toString().includes('CRITICO') ? '#ff3333' : (msg.payload || '').toString().includes('ALERTA') ? '#ffaa00' : (msg.payload || '').toString().includes('PRECAUCION') ? '#ffaa00' : '#00aa55'}};color:white;\">\n    {{msg.payload}}\n</div>",
+        "storeOutMessages": true,
+        "fwdInMessages": true,
+        "resendOnRefresh": false,
+        "templateScope": "local",
+        "className": "",
+        "x": 410,
+        "y": 690,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "sqlite_init_baterias",
+        "type": "inject",
+        "z": "698d30b5b254f201",
+        "name": "Crear tabla SQLite",
+        "props": [
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": true,
+        "onceDelay": 1,
+        "topic": "CREATE TABLE IF NOT EXISTS monitoreo_bateria (id INTEGER PRIMARY KEY AUTOINCREMENT, fecha TEXT, voltaje REAL, temperatura REAL, soc INTEGER, estado TEXT);",
+        "x": 1310,
+        "y": 60,
+        "wires": [
+            [
+                "sqlite_baterias_db"
+            ]
+        ]
+    },
+    {
+        "id": "mqtt_sql_voltaje",
+        "type": "mqtt in",
+        "z": "698d30b5b254f201",
+        "name": "SQL MQTT Voltaje",
+        "topic": "bateria/voltaje",
+        "qos": "0",
+        "datatype": "auto",
+        "broker": "broker_hivemq",
+        "inputs": 0,
+        "x": 1030,
+        "y": 200,
+        "wires": [
+            [
+                "fn_preparar_sqlite"
+            ]
+        ]
+    },
+    {
+        "id": "mqtt_sql_temp",
+        "type": "mqtt in",
+        "z": "698d30b5b254f201",
+        "name": "SQL MQTT Temperatura",
+        "topic": "bateria/temperatura",
+        "qos": "0",
+        "datatype": "auto",
+        "broker": "broker_hivemq",
+        "inputs": 0,
+        "x": 1050,
+        "y": 300,
+        "wires": [
+            [
+                "fn_preparar_sqlite"
+            ]
+        ]
+    },
+    {
+        "id": "mqtt_sql_alarma",
+        "type": "mqtt in",
+        "z": "698d30b5b254f201",
+        "name": "SQL MQTT Alarma",
+        "topic": "bateria/alarma",
+        "qos": "0",
+        "datatype": "auto",
+        "broker": "broker_hivemq",
+        "inputs": 0,
+        "x": 1030,
+        "y": 420,
+        "wires": [
+            [
+                "fn_preparar_sqlite"
+            ]
+        ]
+    },
+    {
+        "id": "fn_preparar_sqlite",
+        "type": "function",
+        "z": "698d30b5b254f201",
+        "name": "Preparar INSERT SQLite",
+        "func": "let topic = msg.topic;\nlet payload = msg.payload;\n\nif (topic === \"bateria/voltaje\") {\n    flow.set(\"voltaje_sql\", parseFloat(payload));\n}\n\nif (topic === \"bateria/temperatura\") {\n    flow.set(\"temperatura_sql\", parseFloat(payload));\n}\n\nif (topic === \"bateria/alarma\") {\n    flow.set(\"estado_sql\", payload.toString());\n}\n\nlet voltaje = flow.get(\"voltaje_sql\");\nlet temperatura = flow.get(\"temperatura_sql\");\nlet estado = flow.get(\"estado_sql\") || \"NORMAL\";\n\nif (voltaje === undefined || temperatura === undefined) {\n    return null;\n}\n\nlet ahora = Date.now();\nlet ultimo = flow.get(\"ultimo_guardado_sql\") || 0;\n\nif (ahora - ultimo < 3000) {\n    return null;\n}\n\nflow.set(\"ultimo_guardado_sql\", ahora);\n\nlet soc = 0;\n\nif (voltaje >= 48) {\n    soc = 100;\n} else if (voltaje >= 46) {\n    soc = 75;\n} else if (voltaje >= 44) {\n    soc = 50;\n} else if (voltaje >= 42) {\n    soc = 25;\n} else {\n    soc = 0;\n}\n\nestado = estado.replace(/'/g, \"''\");\n\nmsg.topic = `INSERT INTO monitoreo_bateria (fecha, voltaje, temperatura, soc, estado) VALUES (datetime('now','localtime'), ${voltaje}, ${temperatura}, ${soc}, '${estado}');`;\n\nreturn msg;",
+        "outputs": 1,
+        "x": 1330,
+        "y": 300,
+        "wires": [
+            [
+                "sqlite_baterias_db"
+            ]
+        ]
+    },
+    {
+        "id": "sqlite_baterias_db",
+        "type": "sqlite",
+        "z": "698d30b5b254f201",
+        "mydb": "sqlite_config_baterias",
+        "sqlquery": "msg.topic",
+        "sql": "",
+        "name": "SQLite baterias.db",
+        "x": 1590,
+        "y": 300,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "2ee7cc73ab96c271",
+        "type": "inject",
+        "z": "698d30b5b254f201",
+        "name": "Actualizar historial SQLite",
+        "props": [
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "10",
+        "crontab": "",
+        "once": true,
+        "onceDelay": 2,
+        "topic": "SELECT fecha, voltaje, temperatura, soc, estado FROM monitoreo_bateria ORDER BY id DESC LIMIT 20;",
+        "x": 1040,
+        "y": 540,
+        "wires": [
+            [
+                "f441d2d2fdd9ab34"
+            ]
+        ]
+    },
+    {
+        "id": "f441d2d2fdd9ab34",
+        "type": "sqlite",
+        "z": "698d30b5b254f201",
+        "mydb": "sqlite_config_baterias",
+        "sqlquery": "msg.topic",
+        "sql": "",
+        "name": "Consultar historial SQLite",
+        "x": 1310,
+        "y": 540,
+        "wires": [
+            [
+                "a455b65edfb4d4df"
+            ]
+        ]
+    },
+    {
+        "id": "a455b65edfb4d4df",
+        "type": "ui_template",
+        "z": "698d30b5b254f201",
+        "group": "cefce0b04bfb979b",
+        "name": "Tabla Historial SQLite",
+        "order": 1,
+        "width": 12,
+        "height": 8,
+        "format": "<div style='padding:10px;'>\n<h3 style='color:#0099cc;'>📋 Registro Histórico de Eventos</h3>\n<table style='width:100%; border-collapse:collapse; font-size:14px;'>\n<thead>\n<tr style='background:#0b1320; color:white;'>\n<th style='padding:8px;'>Fecha</th>\n<th style='padding:8px;'>Voltaje (V)</th>\n<th style='padding:8px;'>Temperatura (°C)</th>\n<th style='padding:8px;'>SOC (%)</th>\n<th style='padding:8px;'>Estado</th>\n</tr>\n</thead>\n<tbody>\n<tr ng-repeat='row in msg.payload' style='border-bottom:1px solid #ddd;'>\n<td style='padding:6px;'>{{row.fecha}}</td>\n<td style='padding:6px;'>{{row.voltaje}}</td>\n<td style='padding:6px;'>{{row.temperatura}}</td>\n<td style='padding:6px;'>{{row.soc}}</td>\n<td style='padding:6px; font-weight:bold;'>{{row.estado}}</td>\n</tr>\n</tbody>\n</table>\n</div>",
+        "storeOutMessages": true,
+        "fwdInMessages": true,
+        "resendOnRefresh": true,
+        "templateScope": "local",
+        "className": "",
+        "x": 1580,
+        "y": 540,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "c46d8a3bd459e9d2",
+        "type": "global-config",
+        "env": [],
+        "modules": {
+            "node-red-dashboard": "3.6.6",
+            "node-red-node-sqlite": "2.0.1"
+        }
+    }
+]
